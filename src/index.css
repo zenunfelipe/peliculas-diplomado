@@ -1,0 +1,187 @@
+/* CSS RESET */
+
+/* 1. Use a more-intuitive box-sizing model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+* {
+  margin: 0;
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  /* 4. Add accessible line-height */
+  line-height: 1.5;
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 6. Improve media defaults */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+/*
+  10. Create a root stacking context
+*/
+#root, #__next {
+  isolation: isolate;
+}
+
+/* FIN CSS RESET */
+
+@font-face {
+    font-family: 'Geom-Regular';
+    src: url('./assets/fonts/geom-font/geom-regular.otf');
+}
+
+@font-face {
+    font-family: 'Polargo-Regular';
+    src: url('./assets/fonts/polargo-font/polargo.ttf');
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #1a1f2e;
+}
+
+.white-text{
+  color: #cbd5e1;
+}
+
+.text-geom-regular{
+  font-family: 'Geom-Regular' !important;
+}
+
+.container{
+  min-height: 100vh;
+  position: relative;
+  background: 
+      linear-gradient(
+          180deg,
+          transparent 0%,
+          rgba(26, 31, 46, 0.1) 10%,
+          rgba(26, 31, 46, 0.2) 20%,
+          rgba(26, 31, 46, 0.35) 30%,
+          rgba(26, 31, 46, 0.5) 40%,
+          rgba(26, 31, 46, 0.65) 50%,
+          rgba(26, 31, 46, 0.8) 60%,
+          rgba(26, 31, 46, 0.9) 70%,
+          rgba(26, 31, 46, 0.95) 80%,
+          rgba(26, 31, 46, 0.98) 90%,
+          #1a1f2e 100%
+      ),
+      url('./assets/img/watchmen-banner.jpg');
+  background-size: cover, cover;
+  background-position: center, center;
+  background-attachment: fixed, fixed;
+  background-repeat: no-repeat, no-repeat;
+  overflow: hidden;
+}
+
+.container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+      radial-gradient(
+          ellipse at center,
+          rgba(26, 31, 46, 0.0) 0%,
+          rgba(26, 31, 46, 0.1) 15%,
+          rgba(26, 31, 46, 0.2) 25%,
+          rgba(26, 31, 46, 0.35) 35%,
+          rgba(26, 31, 46, 0.5) 45%,
+          rgba(26, 31, 46, 0.65) 55%,
+          rgba(26, 31, 46, 0.8) 65%,
+          rgba(26, 31, 46, 0.9) 75%,
+          rgba(26, 31, 46, 0.95) 85%,
+          rgba(26, 31, 46, 1) 100%
+      ),
+      linear-gradient(
+          135deg,
+          rgba(26, 31, 46, 0.05) 0%,
+          rgba(26, 31, 46, 0.15) 15%,
+          rgba(26, 31, 46, 0.25) 25%,
+          rgba(26, 31, 46, 0.4) 35%,
+          rgba(26, 31, 46, 0.55) 45%,
+          rgba(26, 31, 46, 0.7) 55%,
+          rgba(26, 31, 46, 0.85) 70%,
+          rgba(26, 31, 46, 0.95) 85%,
+          rgba(26, 31, 46, 1) 100%
+      );
+  z-index: 1;
+}
+
+.main-nav{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 80px;
+  gap: 20px;
+}
+
+.main-div{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  line-height: 80px;
+}
+
+.main-title{
+  font-family: 'Geom-Regular' !important;
+  font-size: 100px;
+  color: #e2fc20;
+}
+
+.nav-item{
+  font-family: 'Polargo-Regular';
+  font-size: 40px;
+  text-decoration: none;
+  position: relative;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.nav-item:hover {
+  color: #e2fc20;
+  transform: translateY(-2px);
+}
+
+.nav-item:hover::before {
+  width: 100%;
+}
